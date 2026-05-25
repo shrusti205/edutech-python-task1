@@ -1,0 +1,60 @@
+     1) hello.py
+
+CODE: 
+print("Hello, Edutech Solution!")
+
+name = "Shrusti"
+college = "P.P. Savani University"
+branch = "Computer Science Engineering"
+
+print("Name:", name)
+print("College:", college)
+print("Branch:", branch)
+
+age = 20
+cgpa = 8.5
+
+print("Age:", age)
+print("CGPA:", cgpa)
+
+print("Python setup completed successfully!")
+
+
+    2)1. Difference between Python 2 and Python 3
+
+Python 2:
+- Older version
+- print without parentheses
+- Limited Unicode support
+
+Python 3:
+- Latest version
+- print() uses parentheses
+- Better Unicode support
+
+2. What are PEP 8 guidelines?
+
+PEP 8 is Python’s coding style guide.
+
+Rules:
+- Use 4-space indentation
+- Use meaningful names
+- Proper spacing
+- Readable code
+
+
+README.md
+# Edutech Solution Python Internship Task 1
+
+## Task Completed
+Python Environment & Syntax Basics
+
+## Work Done
+- Executed Python code using online compiler
+- Learned variables and syntax basics
+- Captured output screenshot
+
+## Submitted By
+Shrusti
+P.P. Savani University
+CSE
